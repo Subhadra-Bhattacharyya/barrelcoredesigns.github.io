@@ -16,7 +16,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 1rem 2rem;
-  background: rgba(28, 28, 28, 0.9); /* semi-transparent black */
+  background: rgba(28, 28, 28, 0.9);
 }
 .logo {
   height: 100px;
@@ -33,7 +33,7 @@ body {
   font-weight: 500;
 }
 .navbar a:hover {
-  color: #f4a300; /* golden hover */
+  color: #f4a300;
 }
 
 /* Hero Section */
@@ -45,49 +45,7 @@ body {
 .hero h1 {
   font-size: 3rem;
   margin-bottom: 1rem;
-  color: #f4a300; /* golden title */
-}
-.contact {
-  background: #1a1a1a; /* dark beer theme */
-  color: #fff;
-  text-align: center;
-  padding: 60px 20px;
-}
-
-.contact h2 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-  color: #ffcc00; /* beer gold */
-}
-
-.contact a {
-  color: #ffcc00;
-  text-decoration: none;
-  font-weight: bold;
-}
-.about {
-  background: #f8f5f0; /* light cream - beer foam vibe */
-  color: #333;
-  text-align: center;
-  padding: 80px 20px;
-}
-
-.about h2 {
-  font-size: 2.2rem;
-  margin-bottom: 20px;
-  color: #b33a00; /* deep beer red */
-}
-
-.about p {
-  max-width: 800px;
-  margin: 10px auto;
-  font-size: 1.1rem;
-  line-height: 1.6;
-}
-
-
-.contact a:hover {
-  text-decoration: underline;
+  color: #f4a300;
 }
 .hero p {
   font-size: 1.3rem;
@@ -107,19 +65,19 @@ body {
   background: #f4a300;
   color: #1c1c1c;
 }
+
+/* Services */
 .services {
   padding: 60px 20px;
   text-align: center;
   background: linear-gradient(90deg, #3a0d0d, #5e1d04, #7b3b00);
   color: #fff;
 }
-
 .services h2 {
   font-size: 2.5rem;
   margin-bottom: 40px;
   color: #f39c12;
 }
-
 .service-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -127,7 +85,6 @@ body {
   max-width: 1100px;
   margin: 0 auto;
 }
-
 .service-card {
   background: #1c1c1c;
   padding: 25px;
@@ -136,18 +93,15 @@ body {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   text-align: left;
 }
-
 .service-card:hover {
   transform: translateY(-8px);
   box-shadow: 0 10px 20px rgba(0,0,0,0.5);
 }
-
 .service-card h3 {
   font-size: 1.4rem;
   margin-bottom: 12px;
   color: #f39c12;
 }
-
 .service-card p {
   font-size: 1rem;
   line-height: 1.6;
@@ -160,45 +114,41 @@ body {
   display: block;
   text-align: center;
 }
+
+/* About */
 .about {
   padding: 80px 10%;
   background: linear-gradient(to right, #fff8f0, #fdf3e7);
   color: #333;
   text-align: center;
 }
-
 .about h2 {
   font-size: 2.5rem;
   margin-bottom: 40px;
   color: #d35400;
   font-weight: bold;
 }
-
 .about-container {
   display: flex;
   align-items: center;
   gap: 40px;
   flex-wrap: wrap;
 }
-
 .about-image img {
   max-width: 300px;
   border-radius: 15px;
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
-
 .about-content {
   flex: 1;
   text-align: left;
 }
-
 .about-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
   margin: 30px 0;
 }
-
 .about-card {
   background: #fff;
   padding: 20px;
@@ -207,69 +157,61 @@ body {
   text-align: center;
   transition: transform 0.3s ease;
 }
-
 .about-card:hover {
   transform: translateY(-8px);
 }
-
 .about-card i {
   font-size: 2rem;
   color: #f39c12;
   margin-bottom: 10px;
 }
-
 .about-card h3 {
   font-size: 1.2rem;
   margin-bottom: 8px;
   color: #c0392b;
 }
-
 .about-footer {
   margin-top: 20px;
   font-style: italic;
   color: #555;
 }
 
+/* Contact */
 .contact {
   background: #fffaf2;
   padding: 60px 20px;
   text-align: center;
 }
-
 .contact h2 {
   color: #d35400;
   font-size: 2rem;
   margin-bottom: 20px;
 }
-
 .contact p {
   font-size: 1.1rem;
   color: #333;
   margin: 8px 0;
 }
-
 .contact a {
   color: #d35400;
   font-weight: bold;
   text-decoration: none;
 }
-
 .contact a:hover {
   text-decoration: underline;
 }
-/* Gallery Styling */
+
+/* Gallery */
 .gallery {
   text-align: center;
   padding: 50px 20px;
   background-color: #fdf9f3;
 }
-
 .gallery h2 {
   font-size: 2em;
   color: #d35400;
   margin-bottom: 30px;
 }
-
 .gallery-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -277,7 +219,6 @@ body {
   max-width: 1100px;
   margin: auto;
 }
-
 .gallery-container img {
   width: 100%;
   height: 250px;
@@ -287,13 +228,10 @@ body {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   cursor: pointer;
 }
-
-/* Hover Zoom Effect */
 .gallery-container img:hover {
   transform: scale(1.08);
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
 }
-
 
 /* Footer */
 footer {
@@ -303,4 +241,88 @@ footer {
   color: #fdfcf7;
   margin-top: 2rem;
   font-size: 0.9rem;
+}
+
+/* ============================= */
+/* 📱 Responsive Adjustments */
+/* ============================= */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Tablet View */
+@media (max-width: 992px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 1rem;
+    text-align: center;
+  }
+  .navbar ul {
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+  }
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-content {
+    text-align: center;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+    padding: 0 8px;
+  }
+  .logo {
+    height: 70px;
+  }
+  .hero {
+    padding: 4rem 1rem;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+  .hero p {
+    font-size: 0.95rem;
+  }
+  .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+  .services h2,
+  .about h2,
+  .gallery h2,
+  .contact h2 {
+    font-size: 1.6rem;
+  }
+  .service-grid,
+  .about-cards,
+  .gallery-container {
+    grid-template-columns: 1fr;
+  }
+  .service-card,
+  .about-card {
+    width: 100%;
+    text-align: center;
+  }
+  .about-image img {
+    max-width: 100%;
+  }
+  footer {
+    font-size: 0.8rem;
+    padding: 0.8rem;
+  }
 }
